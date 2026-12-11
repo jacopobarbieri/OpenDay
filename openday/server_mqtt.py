@@ -4,7 +4,7 @@ import os
 
 BROKER = "mqtt.ssh.edu.it" 
 PORT = 1883
-TOPICS = [("Atrio/T", 0), ("Atrio/H", 0), ("Atrio/P", 0), ("Lab/T", 0), ("Lab/H", 0), ("Lab/P", 0)] 
+TOPICS = [("Atrio/T", 0), ("Atrio/H", 0), ("Atrio/P", 0), ("Atrio/A", 0), ("Lab/T", 0), ("Lab/H", 0), ("Lab/P", 0), ("Lab/A", 0)]
 
 # Salva il file JSON nella stessa cartella dello script
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
